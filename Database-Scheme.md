@@ -12,4 +12,16 @@
 | zipcode     | Integer   | Not Null     |
 | price       | Numeric   | Not Null     |
 | occupancy   | Integer   | Not Null     |
-| created_at  | datetime  | Not Null     |
+| created_at  | Date      | Not Null     |
+
+
+## Bookings
+
+| Column Name | Data Type | Details      |
+|-------------|-----------|--------------|
+| id          | Integer   | PK, Not Null |
+| spot_id     | Integer   | Not Null, FK |
+| user_id     | Integer   | Not Null, FK |
+| start_date  | Date      | Not Null     |
+| end_date    | Date      | Not Null     |
+| guest_num   | Integer   | Not Null     |
