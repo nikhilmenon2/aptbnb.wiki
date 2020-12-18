@@ -25,3 +25,12 @@
 | start_date  | Date      | Not Null     |
 | end_date    | Date      | Not Null     |
 | guest_num   | Integer   | Not Null     |
+
+## Users
+| Column Name | Data Type | Details          |
+|-------------|-----------|------------------|
+| id          | Integer   | PK, Not Null     |
+| username    | string    | Not Null, Unique |
+| email       | string    | Not Null, Unique |
+| password    | string    | Not Null         |
+| createdAt   | Date      | Not Null         |
