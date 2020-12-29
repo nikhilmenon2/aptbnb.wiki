@@ -34,3 +34,10 @@
 | email       | string    | Not Null, Unique |
 | password    | string    | Not Null         |
 | createdAt   | Date      | Not Null         |
+
+## Images
+| Column Name | Data Type | Details      |
+|-------------|-----------|--------------|
+| id          | Integer   | PK, Not Null |
+| image_url   | string    | Not Null     |
+| spot_id     | Integer   | Not Null, FK |
